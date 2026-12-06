@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A(32,12,15) ≥ 646 | Codeword Research by Apple Lamps</title>
+<meta name="description" content="A binary constant-weight code with 646 distinct 32-bit words of weight 15 and minimum Hamming distance 12. Download the codewords and independently verify A(32,12,15) ≥ 646.">
+<meta name="author" content="Apple Lamps">
+<link rel="canonical" href="https://applelamps.github.io/codeword-research/">
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:title" content="A(32,12,15) ≥ 646 | Codeword Research">
+<meta property="og:description" content="646 codewords. All 208,335 pairs checked. Download the construction and verifier.">
+<meta property="og:url" content="https://applelamps.github.io/codeword-research/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="A(32,12,15) ≥ 646 | Codeword Research">
+<meta name="twitter:description" content="646 codewords. All 208,335 pairs checked. Download the construction and verifier.">
+<style>
+:root{color-scheme:light;--paper:#f8f5ec;--ink:#182420;--muted:#46574f;--line:#a9b1a4;--green:#215942;--mono:ui-monospace,Consolas,monospace}*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.55 system-ui,sans-serif}
+.frame{width:min(100% - 2rem,66rem);margin-inline:auto}
+a{color:var(--green);text-underline-offset:.22em}a:hover{text-decoration-thickness:2px}a:focus-visible{outline:2px solid var(--green);outline-offset:4px}
+header{border-bottom:1px solid var(--line)}header .frame,footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.35rem 1.3rem;padding-block:1rem}
+.micro,dt,caption{font:700 .77rem/1.45 var(--mono);letter-spacing:.075em;text-transform:uppercase}
+.hero{padding-block:2rem 2.4rem;border-bottom:2px solid var(--ink);display:grid;grid-template-columns:1fr minmax(14rem,.43fr);gap:1.5rem;align-items:end}
+h1,h2{font-family:Georgia,serif;line-height:1.05}h1{font-size:clamp(2rem,5vw,3.75rem);font-weight:400;margin:.35rem 0}
+.count{display:block;color:var(--green);font-size:clamp(6rem,18vw,12rem);line-height:.85;letter-spacing:-.075em;margin-left:-.04em}
+.intro{max-width:35rem;margin:.9rem 0 1.15rem}.links{display:flex;gap:.8rem 1.15rem;flex-wrap:wrap;align-items:center}
+.primary{background:var(--green);color:#fff;padding:.5rem .8rem;text-decoration:none}.primary:hover{text-decoration:underline}
+dl{margin:0;border-top:1px solid var(--line)}dl div{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.6rem 0;border-bottom:1px solid var(--line)}dd{margin:0;font:700 1.15rem var(--mono)}
+.section{padding:1.35rem 0 1.7rem;border-bottom:1px solid var(--line)}h2{font-size:1.75rem;margin:0 0 .65rem}.verify{display:grid;grid-template-columns:1fr minmax(13rem,.43fr);gap:1.3rem}
+code{font-family:var(--mono)}pre{background:#e9ede1;margin:0;padding:.75rem;white-space:pre-wrap;overflow-wrap:anywhere}p{margin:.65rem 0}.hash{font-size:.82rem;overflow-wrap:anywhere}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}caption{text-align:left;padding-bottom:.4rem}th,td{border-bottom:1px solid var(--line);text-align:left;padding:.25rem .35rem}td:last-child,thead th:last-child{text-align:right}
+.archive{list-style:none;margin:0;padding:0}.archive li{padding:.45rem 0}.archive a{font-weight:650}
+footer{color:var(--muted);font-size:.9rem}
+@media(max-width:42rem){.hero,.verify{grid-template-columns:1fr}.hero{padding-top:1.4rem}dl div{padding:.45rem 0}}
+</style>
+</head>
+<body>
+<header><div class="frame"><span class="micro">Codeword Research / Apple Lamps</span><a href="https://github.com/AppleLamps/codeword-research">GitHub repository</a></div></header>
+<main class="frame">
+<section class="hero" aria-labelledby="result">
+<div>
+<p class="micro">Binary constant-weight codes</p>
+<h1 id="result"><span class="count">646</span> codewords for A(32,12,15)</h1>
+<p class="intro">Each word is 32 bits long with exactly 15 ones. Any two words differ in at least 12 positions. The construction proves A(32,12,15) ≥ 646; it does not establish the maximum.</p>
+<div class="links"><a class="primary" href="https://github.com/AppleLamps/codeword-research/releases/download/a32.12.15-646/a32.12.15.646.hex">Download the codewords</a><a href="https://github.com/AppleLamps/codeword-research/releases/download/a32.12.15-646/verify_646.py">Download the verifier</a></div>
+</div>
+<dl aria-label="Construction parameters"><div><dt>Word length</dt><dd>32</dd></div><div><dt>Ones per word</dt><dd>15</dd></div><div><dt>Minimum distance</dt><dd>12</dd></div><div><dt>Pairs checked</dt><dd>208,335</dd></div></dl>
+</section>
+<section class="section verify" aria-labelledby="verify">
+<div><h2 id="verify">Verify the result</h2><p>Save both files in the same folder and run with Python 3.10 or newer. No third-party packages needed.</p>
+<pre><code>python verify_646.py a32.12.15.646.hex</code></pre>
+<p class="hash"><a href="https://github.com/AppleLamps/codeword-research/releases/download/a32.12.15-646/SHA256SUMS.txt">SHA-256:</a> <code>44c6fe6c2a3bfbfaaad7f88ec069a04c47b210f779105b870f2d4e7f261eabc2</code></p></div>
+<table><caption>Pairwise Hamming distances</caption><thead><tr><th scope="col">Distance</th><th scope="col">Pairs</th></tr></thead><tbody><tr><th scope="row">12</th><td>55,017</td></tr><tr><th scope="row">16</th><td>108,295</td></tr><tr><th scope="row">20</th><td>44,006</td></tr><tr><th scope="row">24</th><td>1,017</td></tr></tbody></table>
+</section>
+<section class="section" aria-labelledby="archive">
+<h2 id="archive">Construction archive</h2>
+<ul class="archive">
+<li><a href="https://github.com/AppleLamps/codeword-research/blob/main/results/a32.12.15-646.md">646 construction notes</a> · How the original result was built</li>
+<li><a href="https://github.com/AppleLamps/codeword-research/tree/main/results/a32.12.15-646-checkpoints">Seven alternate 646s</a> · Distinct verified codeword lists</li>
+<li><a href="https://github.com/AppleLamps/codeword-research/releases/tag/a32.12.15-642">642 codewords</a> · Earlier verified release</li>
+<li><a href="https://github.com/AppleLamps/codeword-research/tree/main/results/a32.12.15-607-gold-pair">607 codewords</a> · Gold-code pair experiment with a reproducible build</li>
+</ul>
+</section>
+</main>
+<footer class="frame"><span>Research by Apple Lamps. The original 646 search used Gemini Neon.</span><a href="https://github.com/AppleLamps/codeword-research/releases/tag/a32.12.15-646">Cite the GitHub release</a></footer>
+</body>
+</html>

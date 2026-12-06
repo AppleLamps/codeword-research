@@ -1,5 +1,7 @@
 # Codeword Research
 
+[Public research page](https://applelamps.github.io/codeword-research/)
+
 ## 646 codewords for A(32,12,15)
 
 **Best construction in this repository: 646 words.** Each word is 32 bits long and contains exactly 15 ones. Every pair differs in at least 12 positions. This proves **A(32,12,15) ≥ 646**, not that 646 is the maximum.
