@@ -1,6 +1,6 @@
-# Research Breakthroughs
+# Codeword Research
 
-Apple Lamps's public archive of research results. Each write-up states what changed, shows the evidence, and gives readers a way to check it.
+Apple Lamps's public archive of research on constant-weight codes. Each write-up states what changed, shows the evidence, and gives readers a way to check it.
 
 ## Research tools
 
