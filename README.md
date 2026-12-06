@@ -33,5 +33,7 @@ The verifier should report **PASS**, **208,335 pairs**, and a **minimum distance
 | --- | --- | --- |
 | **A(32,12,15) ≥ 646** | Best released here | [Release](https://github.com/AppleLamps/codeword-research/releases/tag/a32.12.15-646) · [Search notes](results/a32.12.15-646.md) |
 | **A(32,12,15) ≥ 642** | Earlier verified construction | [Release and verifier](https://github.com/AppleLamps/codeword-research/releases/tag/a32.12.15-642) |
+| Seven alternative 646-word checkpoints | Verified; same lower bound | [Codewords and checksums](results/a32.12.15-646-checkpoints/) |
+| 607-word Gold-code pair | Verified alternate construction; below 646 | [Certificate and replay](results/a32.12.15-607-gold-pair/) |
 
 New constructions go in the results archive once the full word list passes an independent check. Use the [result template](RESULT-TEMPLATE.md) for new write-ups.
