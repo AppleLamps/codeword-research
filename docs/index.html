@@ -48,6 +48,12 @@ footer{color:var(--muted);font-size:.9rem}
 </div>
 <dl aria-label="Construction parameters"><div><dt>Word length</dt><dd>32</dd></div><div><dt>Ones per word</dt><dd>15</dd></div><div><dt>Minimum distance</dt><dd>12</dd></div><div><dt>Pairs checked</dt><dd>208,335</dd></div></dl>
 </section>
+<section class="section" aria-labelledby="problem">
+<h2 id="problem">What are we trying to pack?</h2>
+<p>A <strong>codeword</strong> is one allowed bit pattern. For example, <code>110000</code> and <code>001100</code> both have two ones, but differ at four positions. That difference count is their Hamming distance.</p>
+<p>The challenge is to fit as many allowed patterns as possible under fixed rules. Here, the rules are 32 bits, exactly 15 ones, and at least 12 differing positions in every pair. More patterns means more messages under the same constraints; this spacing allows unique recovery after up to five bit flips.</p>
+<p><strong>Apple Lamps</strong> maintains this research project. Mathematician <a href="https://aeb.win.tue.nl/">Andries E. Brouwer</a>, professor emeritus at Eindhoven University of Technology, maintains the <a href="https://aeb.win.tue.nl/codes/Andw.html">reference table of bounds</a>. The 646 construction was submitted to him for consideration.</p>
+</section>
 <section class="section verify" aria-labelledby="verify">
 <div><h2 id="verify">Verify the result</h2><p>Save both files in the same folder and run with Python 3.10 or newer. No third-party packages needed.</p>
 <pre><code>python verify_646.py a32.12.15.646.hex</code></pre>
