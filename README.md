@@ -8,7 +8,7 @@ Apple Lamps is using Neon, a Gemini model, to search for larger constant-weight 
 
 ## Results
 
-No results have been published here yet.
+- [A(32,12,15) ≥ 646](https://github.com/AppleLamps/codeword-research/releases/tag/a32.12.15-646): 646 distinct weight-15 words of length 32, with minimum Hamming distance 12. The release includes the full construction and an independent verifier.
 
 ## Post a result
 
